@@ -1,2 +1,2 @@
-echo 2
+echo Two(2)
 bash count3.sh
